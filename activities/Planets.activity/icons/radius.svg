@@ -1,18 +1,1 @@
-<svg width="36" height="37" xmlns="http://www.w3.org/2000/svg">
- <!-- Created with Method Draw - http://github.com/duopixel/Method-Draw/ -->
- <g>
-  <title>background</title>
-  <rect fill="none" id="canvas_background" height="39" width="38" y="-1" x="-1"/>
-  <g display="none" overflow="visible" y="0" x="0" height="100%" width="100%" id="canvasGrid">
-   <rect fill="url(#gridpattern)" stroke-width="0" y="0" x="0" height="100%" width="100%"/>
-  </g>
- </g>
- <g>
-  <title>Layer 1</title>
-  <g id="svg_6">
-   <ellipse ry="15.981707" rx="15.981707" id="svg_2" cy="17.599413" cx="17.223553" stroke="#000" fill="#fff"/>
-   <ellipse ry="1.345258" rx="1.345258" id="svg_4" cy="17.676454" cx="17.331214" stroke-opacity="null" stroke="#000" fill="#000000"/>
-   <line stroke-linecap="null" stroke-linejoin="null" id="svg_5" y2="17.766138" x2="33.233976" y1="17.766138" x1="18.317737" stroke-opacity="null" stroke="#000" fill="none"/>
-  </g>
- </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="37"><g><title>background</title><rect id="canvas_background" width="38" height="39" x="-1" y="-1" fill="none"/><g id="canvasGrid" width="100%" height="100%" x="0" y="0" display="none"><rect width="100%" height="100%" x="0" y="0" fill="url(#gridpattern)" stroke-width="0"/></g></g><g><title>Layer 1</title><g id="svg_6"><ellipse id="svg_2" cx="17.224" cy="17.599" fill="#fff" stroke="#000" rx="15.982" ry="15.982"/><ellipse id="svg_4" cx="17.331" cy="17.676" fill="#000" stroke="#000" stroke-opacity="null" rx="1.345" ry="1.345"/><line id="svg_5" x1="18.318" x2="33.234" y1="17.766" y2="17.766" fill="none" stroke="#000" stroke-linecap="null" stroke-linejoin="null" stroke-opacity="null"/></g></g></svg>
